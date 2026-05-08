@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    
+    <title>কুরকামতা যুব উন্নয়ন ফাউন্ডেশন | Kurkamata Youth Development Foundation</title>
+<meta name="description" content="কুরকামতা যুব উন্নয়ন ফাউন্ডেশন একটি স্বেচ্ছাসেবী সংগঠন...">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>কুরকামতা যুব উন্নয়ন ফাউন্ডে | মানবিক সেবায় আমরা একতাবদ্ধ</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        body { 
+            font-family: 'Hind Siliguri', sans-serif; 
+            scroll-behavior: smooth;
+            background-color: #fcfdfd;
+        }
+        .nav-blur { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(15px); }
+        .hero-overlay { background: linear-gradient(to right, rgba(0,0,0,0.7) 20%, rgba(0,0,0,0.2) 100%); }
+        
+        /* কাস্টম শ্যাডো এবং বর্ডার */
+        .premium-card {
+            background: #ffffff;
+            border: 1px solid #f1f5f9;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.02), 0 8px 10px -6px rgba(0, 0, 0, 0.02);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .premium-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px -12px rgba(22, 163, 74, 0.12);
+            border-color: #dcfce7;
+        }
+
+        .input-focus {
+            transition: all 0.3s ease;
+            border: 1.5px solid #e2e8f0;
+        }
+        .input-focus:focus {
+            border-color: #16a34a;
+            background-color: #fff;
+            box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.08);
+            outline: none;
+        }
+
+        /* সুন্দর স্ক্রলবার */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #16a34a; border-radius: 10px; }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <nav class="fixed top-0 w-full z-[100] nav-blur border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-11 h-11 bg-green-600 rounded-2xl flex items-center justify-center text-white shadow-lg shadow-green-200">
+                    <i data-lucide="heart-handshake" class="w-6 h-6"></i>
+                </div>
+                <div class="flex flex-col leading-tight">
+                    <span class="text-base font-bold text-slate-800 tracking-tight">কুরকামতা<span class="text-green-600"> যুব উন্নয়ন ফাউন্ডেশন</span></span>
+                    <span class="text-[10px] uppercase tracking-[0.2em] text-slate-400 font-bold">Social Welfare</span>
+                </div>
+            </div>
+            
+            <div class="hidden lg:flex items-center gap-10 font-semibold text-[15px]">
+                <a href="#" class="text-green-600">হোম</a>
+                <a href="#goals" class="text-slate-500 hover:text-green-600 transition-all">আমাদের লক্ষ্য</a>
+                <a href="#contact" class="text-slate-500 hover:text-green-600 transition-all">যোগাযোগ</a>
+                <a href="#" class="bg-slate-900 text-white px-7 py-3 rounded-xl hover:bg-green-600 transition-all shadow-xl shadow-slate-200">সদস্য হোন</a>
+            </div>
+            
+            <button class="lg:hidden p-2 text-slate-600"><i data-lucide="align-right"></i></button>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex items-center pt-20">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=2000" class="w-full h-full object-cover" alt="Village Work">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-6 w-full">
+            <div class="max-w-3xl space-y-8">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-green-400 text-sm font-bold">
+                    <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+                    অলাভজনক স্বেচ্ছাসেবী সংগঠন
+                </div>
+                <h1 class="text-5xl md:text-8xl font-bold text-white leading-[1.1]">মানবতার তরে <br><span class="text-green-500 underline decoration-white/20">আমাদের ঐক্য</span></h1>
+                <p class="text-xl text-gray-300 leading-relaxed max-w-xl font-light">
+                    আমরা গ্রামের সাধারণ মানুষের মুখে হাসি ফটাতে কাজ করি। শিক্ষা, চিকিৎসা এবং সামাজিক সচেনতনতাই আমাদের মূল হাতিয়ার।
+                </p>
+                <div class="flex flex-wrap gap-5">
+                    <a href="https://www.supportkori.com/shahrastinews" class="bg-green-600 hover:bg-green-700 text-white px-10 py-5 rounded-2xl font-bold text-lg shadow-2xl shadow-green-600/30 transition-all transform hover:scale-105">অনুদান দিন</a>
+                    <a href="#" class="bg-white hover:bg-gray-100 text-slate-900 px-10 py-5 rounded-2xl font-bold text-lg transition-all shadow-xl">ভিডিও দেখুন</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <section id="goals" class="py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Header -->
+        <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+            
+            <div class="max-w-xl">
+                <h2 class="text-3xl md:text-5xl font-bold text-slate-900 mb-4 italic">
+                    আমাদের প্রধান <span class="text-green-600">কর্মপরিকল্পনা</span>
+                </h2>
+                <p class="text-slate-500 text-base md:text-lg">
+                    একটি সুন্দর ও সমৃদ্ধ গ্রাম গড়ার লক্ষে আমরা নিচের ৪টি স্তম্ভ নিয়ে কাজ করছি।
+                </p>
+            </div>
+
+            <div class="hidden md:block h-1 w-32 bg-green-100 rounded-full mb-2"></div>
+
+        </div>
+
+        <!-- 2x2 Grid -->
+        <div class="grid grid-cols-2 gap-6 md:gap-8">
+
+            <!-- Card 1 -->
+<div class="premium-card p-6 md:p-10 rounded-2xl bg-white border border-slate-100 h-full flex flex-col">
+    <div class="w-12 h-12 md:w-16 md:h-16 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center mb-4 md:mb-6">
+        <i data-lucide="graduation-cap" class="w-5 h-5 md:w-7 md:h-7"></i>
+    </div>
+    <h3 class="text-lg md:text-2xl font-bold mb-2 md:mb-4">শিক্ষা প্রকল্প</h3>
+    <p class="text-slate-500 text-sm md:text-base leading-relaxed flex-grow">
+        অসহায় মেধাবী শিক্ষার্থীদের পড়ার খরচ ও শিক্ষা উপকরণ বিতরণ।
+    </p>
+</div>
+
+<!-- Card 2 -->
+<div class="premium-card p-6 md:p-10 rounded-2xl bg-white border border-slate-100 h-full flex flex-col">
+    <div class="w-12 h-12 md:w-16 md:h-16 bg-green-50 text-green-600 rounded-xl flex items-center justify-center mb-4 md:mb-6">
+        <i data-lucide="heart-pulse" class="w-5 h-5 md:w-7 md:h-7"></i>
+    </div>
+    <h3 class="text-lg md:text-2xl font-bold mb-2 md:mb-4">ফ্রি চিকিৎসা</h3>
+    <p class="text-slate-500 text-sm md:text-base leading-relaxed flex-grow">
+        অভিজ্ঞ ডাক্তারদের মাধ্যমে নিয়মিত হেলথ ক্যাম্প ও ঔষধ প্রদান।
+    </p>
+</div>
+
+<!-- Card 3 (updated to tree) -->
+<div class="premium-card p-6 md:p-10 rounded-2xl bg-white border border-slate-100 h-full flex flex-col">
+    <div class="w-12 h-12 md:w-16 md:h-16 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center mb-4 md:mb-6">
+        <i data-lucide="tree-pine" class="w-5 h-5 md:w-7 md:h-7"></i>
+    </div>
+    <h3 class="text-lg md:text-2xl font-bold mb-2 md:mb-4">বৃক্ষরোপণ কর্মসূচি</h3>
+    <p class="text-slate-500 text-sm md:text-base leading-relaxed flex-grow">
+        পরিবেশ রক্ষায় ও সবুজায়ন বৃদ্ধির লক্ষ্যে নিয়মিত বৃক্ষরোপণ কার্যক্রম পরিচালনা করা হয়।
+    </p>
+</div>
+
+<!-- Card 4 -->
+<div class="premium-card p-6 md:p-10 rounded-2xl bg-white border border-slate-100 h-full flex flex-col">
+    <div class="w-12 h-12 md:w-16 md:h-16 bg-orange-50 text-orange-600 rounded-xl flex items-center justify-center mb-4 md:mb-6">
+        <i data-lucide="package" class="w-5 h-5 md:w-7 md:h-7"></i>
+    </div>
+    <h3 class="text-lg md:text-2xl font-bold mb-2 md:mb-4">ত্রাণ বিতরণ</h3>
+    <p class="text-slate-500 text-sm md:text-base leading-relaxed flex-grow">
+        দুর্যোগ ও উৎসবে খাদ্য এবং বস্ত্র দিয়ে মানুষের পাশে দাঁড়ানো।
+    </p>
+</div>
+
+        </div>
+    </div>
+</section>
+
+
+<section style="width:100%;">
+
+  <!-- Heading -->
+  <div style="text-align:center; margin-bottom:20px;">
+    <h2 style="font-size:26px; font-weight:700; color:#1e293b; margin:0;">
+      ফটো <span style="color:#e1e293b">গ্যালারি</span>
+    </h2>
+
+    <p style="color:#64748b; font-size:13px; margin-top:6px;">
+      আমাদের কার্যক্রমের কিছু গুরুত্বপূর্ণ মুহূর্ত
+    </p>
+  </div>
+
+  <!-- Slider -->
+  <div style="width:100%; aspect-ratio:16/9; overflow:hidden; position:relative;">
+
+    <div id="slides" style="display:flex; height:100%; transition:transform 0.5s ease-in-out;">
+
+      <div style="min-width:100%;">
+        <img src="https://i.postimg.cc/zDWDC2FN/IMG-20260426-004910.webp"
+          style="width:100%; height:100%; object-fit:cover;">
+      </div>
+
+      <div style="min-width:100%;">
+        <img src="https://i.postimg.cc/fWXWcqfw/IMG-20260426-004827.webp"
+          style="width:100%; height:100%; object-fit:cover;">
+      </div>
+
+      <div style="min-width:100%;">
+        <img src="https://beautifulbangladeshbb.wordpress.com/wp-content/uploads/2014/04/gram-bangla-bangladesh-photo-gallery-2.jpg"
+          style="width:100%; height:100%; object-fit:cover;">
+      </div>
+
+    </div>
+
+    <!-- Buttons (UNCHANGED) -->
+    <button onclick="prevSlide()"
+      style="position:absolute; top:50%; left:10px; transform:translateY(-50%); background:rgba(0,0,0,0.5); color:#fff; border:none; padding:10px; font-size:20px; cursor:pointer;">
+      ❮
+    </button>
+
+    <button onclick="nextSlide()"
+      style="position:absolute; top:50%; right:10px; transform:translateY(-50%); background:rgba(0,0,0,0.5); color:#fff; border:none; padding:10px; font-size:20px; cursor:pointer;">
+      ❯
+    </button>
+
+  </div>
+
+</section>
+
+<script>
+  let index = 0;
+  const slides = document.getElementById('slides');
+  const total = slides.children.length;
+
+  function showSlide(i) {
+    index = (i + total) % total;
+    slides.style.transform = "translateX(-" + (index * 100) + "%)";
+  }
+
+  function nextSlide() {
+    showSlide(index + 1);
+  }
+
+  function prevSlide() {
+    showSlide(index - 1);
+  }
+
+  setInterval(nextSlide, 3000);
+</script>
+
+
+
+ 
+ <section id="committee" class="py-24 bg-slate-50">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold italic mb-4 text-slate-900">পরিচালনা ও দাতা সদস্যবৃন্দ</h2>
+            <p class="text-slate-500">যাঁদের নিরলস পরিশ্রমে আমাদের এই পথচলা</p>
+        </div>
+
+        <!-- ✅ SINGLE GRID (important fix) -->
+        <div class="grid grid-cols-3 gap-1 md:gap-8">
+
+            <!-- 🔰 Advisor Heading -->
+            <div class="col-span-3">
+                <h3 class="text-center text-xs md:text-xl font-bold text-green-600 mb-2 md:mb-6">
+                    উপদেষ্টা মন্ডলী
+                </h3>
+            </div>
+
+            <!-- Advisor Members -->
+            <!-- 1 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center justify-center md:justify-start gap-1 md:gap-4 shadow-sm hover:shadow-md transition-all text-center md:text-left">
+                <img src="https://i.postimg.cc/qM5mpwW5/IMG-20260425-224703.png" class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800">মাহবুবুর রহমান</h4>
+                    <p class="text-[9px] md:text-sm text-green-600">উপদেষ্টা</p>
+                </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center gap-1 md:gap-4 shadow-sm hover:shadow-md text-center md:text-left">
+                <img src="https://i.postimg.cc/ncPdn2Nd/IMG-20260425-230520.jpg" class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800">তারেক আদনান</h4>
+                    <p class="text-[9px] md:text-sm text-green-600">উপদেষ্টা</p>
+                </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center gap-1 md:gap-4 shadow-sm hover:shadow-md text-center md:text-left">
+                <img src="https://i.postimg.cc/Q8kYr4Hc/e4dc9522b88763968a47c24767e6a6e4.jpg" class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800">মোজাম্মেল খান মিঠু</h4>
+                    <p class="text-[9px] md:text-sm text-green-600">উপদেষ্টা</p>
+                </div>
+            </div>
+
+            <!-- 🔰 Executive Heading -->
+            <div class="col-span-3 mt-2 md:mt-8">
+                <h3 class="text-center text-xs md:text-xl font-bold text-slate-700 mb-2 md:mb-6">
+                    কার্যনির্বাহী সদস্যবৃন্দ
+                </h3>
+            </div>
+
+            <!-- Members -->
+            <!-- copy your rest members here WITHOUT creating new grid -->
+
+             <!-- 1 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center justify-center md:justify-start gap-1 md:gap-4 shadow-sm hover:shadow-md transition-all text-center md:text-left">
+                
+                <img src="https://i.postimg.cc/rwRfsW-Ln/IMG-20260425-215256.jpg" 
+                class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800 leading-tight">আবু বক্কর (ইমন)  </h4>
+                    <p class="text-[9px] md:text-sm text-green-600 leading-tight">কো-অর্ড </p>
+                </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center justify-center md:justify-start gap-1 md:gap-4 shadow-sm hover:shadow-md transition-all text-center md:text-left">
+                
+                <img src="https://i.postimg.cc/x1N68HSP/IMG-20260425-224305.png" 
+                class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800 leading-tight">মানিক হোসেন  </h4>
+                    <p class="text-[9px] md:text-sm text-green-600 leading-tight">কো-অর্ড  </p>
+                </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center justify-center md:justify-start gap-1 md:gap-4 shadow-sm hover:shadow-md transition-all text-center md:text-left">
+                
+                <img src="https://i.postimg.cc/4xHWytTQ/IMG-20260425-220240.jpg" 
+                class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800 leading-tight"> শাকিল হোসেন  </h4>
+                    <p class="text-[9px] md:text-sm text-green-600 leading-tight">কো-অর্ড </p>
+                </div>
+            </div>
+            
+            <!-- 1 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center justify-center md:justify-start gap-1 md:gap-4 shadow-sm hover:shadow-md transition-all text-center md:text-left">
+                
+                <img src="https://i.postimg.cc/VLV7zg2H/IMG-20260425-224738.png" 
+                class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800 leading-tight">মামুন হোসেন </h4>
+                    <p class="text-[9px] md:text-sm text-green-600 leading-tight">সক্রিয় সদস্য </p>
+                </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center justify-center md:justify-start gap-1 md:gap-4 shadow-sm hover:shadow-md transition-all text-center md:text-left">
+                
+                <img src="https://i.postimg.cc/Mpf9HR8D/IMG-20260425-220112.jpg" 
+                class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800 leading-tight">হাবিব আদনান  </h4>
+                    <p class="text-[9px] md:text-sm text-green-600 leading-tight">সক্রিয় সদ </p>
+                </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center justify-center md:justify-start gap-1 md:gap-4 shadow-sm hover:shadow-md transition-all text-center md:text-left">
+                
+                <img src="https://i.postimg.cc/L6bymDGW/1777143897208.jpg" 
+                class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800 leading-tight">আবু বকর  </h4>
+                    <p class="text-[9px] md:text-sm text-green-600 leading-tight">সক্রিয় সদস্য </p>
+                </div>
+            </div>
+            
+            <!-- 1 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center justify-center md:justify-start gap-1 md:gap-4 shadow-sm hover:shadow-md transition-all text-center md:text-left">
+                
+                <img src="https://i.postimg.cc/qv61qndw/IMG-20260425-220057.jpg" 
+                class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800 leading-tight">তাফাজ্জল মাহমুদ  </h4>
+                    <p class="text-[9px] md:text-sm text-green-600 leading-tight">সক্রিয় সদস্য  </p>
+                </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center justify-center md:justify-start gap-1 md:gap-4 shadow-sm hover:shadow-md transition-all text-center md:text-left">
+                
+                <img src="https://i.postimg.cc/HshSTzF2/IMG-20260426-003428.png" 
+                class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800 leading-tight">জালাল হোসেন </h4>
+                    <p class="text-[9px] md:text-sm text-green-600 leading-tight">সক্রিয় সদস্য </p>
+                </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center justify-center md:justify-start gap-1 md:gap-4 shadow-sm hover:shadow-md transition-all text-center md:text-left">
+                
+                <img src="https://i.postimg.cc/rsv5mxPW/IMG-0849.jpg" 
+                class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800 leading-tight">আরিয়ান ফারুক  </h4>
+                    <p class="text-[9px] md:text-sm text-green-600 leading-tight">সক্রিয় সদস্য </p>
+                </div>
+            </div>
+            
+            <!-- 1 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center justify-center md:justify-start gap-1 md:gap-4 shadow-sm hover:shadow-md transition-all text-center md:text-left">
+                
+                <img src="https://i.postimg.cc/4NS8XPjp/IMG-20260426-003940.jpg" 
+                class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800 leading-tight">জিসান মাহমুদ  </h4>
+                    <p class="text-[9px] md:text-sm text-green-600 leading-tight">সক্রিয় সদস্য </p>
+                </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center justify-center md:justify-start gap-1 md:gap-4 shadow-sm hover:shadow-md transition-all text-center md:text-left">
+                
+                <img src="https://i.postimg.cc/fRS8yXh8/IMG-20260425-215316.jpg" 
+                class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800 leading-tight">ইমরান খান </h4>
+                    <p class="text-[9px] md:text-sm text-green-600 leading-tight">কোষাধক্ষ্য  </p>
+                </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center justify-center md:justify-start gap-1 md:gap-4 shadow-sm hover:shadow-md transition-all text-center md:text-left">
+                
+                <img src="https://i.postimg.cc/Qxy6jmv7/IMG-20260426-004430.jpg" 
+                class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800 leading-tight">খালেদ রাসেল  </h4>
+                    <p class="text-[9px] md:text-sm text-green-600 leading-tight">কোষাধক্ষ্য </p>
+                </div>
+            </div>
+
+
+<!-- 1 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center justify-center md:justify-start gap-1 md:gap-4 shadow-sm hover:shadow-md transition-all text-center md:text-left">
+                
+                <img src="https://i.postimg.cc/L6bymDGJ/IMG-20260426-004329.jpg" 
+                class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800 leading-tight">আহমেদ ঈমান  </h4>
+                    <p class="text-[9px] md:text-sm text-green-600 leading-tight">সক্রিয় সদস্য </p>
+                </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center justify-center md:justify-start gap-1 md:gap-4 shadow-sm hover:shadow-md transition-all text-center md:text-left">
+                
+                <img src="https://i.postimg.cc/wBM6PdpF/IMG-20260430-024901.jpg" class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800 leading-tight">মেহেদী হাসান </h4>
+                    <p class="text-[9px] md:text-sm text-green-600 leading-tight"> সক্রিয় সদস্য  </p>
+                </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center justify-center md:justify-start gap-1 md:gap-4 shadow-sm hover:shadow-md transition-all text-center md:text-left">
+                
+                <img src="https://i.postimg.cc/kX2vn2vK/1777507012444.jpg" 
+                class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800 leading-tight"> ফয়সাল আল-মামুন  </h4>
+                    <p class="text-[9px] md:text-sm text-green-600 leading-tight"> সক্রিয় সদস্য </p>
+                </div>
+            </div>
+
+ <!-- 1 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center justify-center md:justify-start gap-1 md:gap-4 shadow-sm hover:shadow-md transition-all text-center md:text-left">
+                
+                <img src="https://i.ibb.co/GDdt9kZ/IMG-0871.jpg" 
+                class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800 leading-tight">আব্দুল্লাহ আল-রিফাত  </h4>
+                    <p class="text-[9px] md:text-sm text-green-600 leading-tight">সক্রিয় সদস্য </p>
+                </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center justify-center md:justify-start gap-1 md:gap-4 shadow-sm hover:shadow-md transition-all text-center md:text-left">
+                
+                <img src="https://i.ibb.co/RGs1g04q/1777508263850.jpg" 
+                class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800 leading-tight"> কামরুল হাসান </h4>
+                    <p class="text-[9px] md:text-sm text-green-600 leading-tight"> সক্রিয় সদস্য  </p>
+                </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="bg-white p-1 md:p-6 rounded-2xl border border-slate-100 flex flex-col md:flex-row items-center justify-center md:justify-start gap-1 md:gap-4 shadow-sm hover:shadow-md transition-all text-center md:text-left">
+                
+                <img src="https://i.ibb.co/3VvWTzf/IMG-20260430-032959.jpg" 
+                class="w-8 h-8 md:w-16 md:h-16 rounded-full object-cover border-2 border-green-100">
+
+                <div>
+                    <h4 class="font-bold text-[10px] md:text-lg text-slate-800 leading-tight"> ইয়াছিনুল ইসলাম </h4>
+                    <p class="text-[9px] md:text-sm text-green-600 leading-tight"> সক্রিয় সদস্য </p>
+                </div>
+            </div>
+         
+
+        </div>
+
+    </div>
+
+</section>
+ 
+ 
+ 
+ 
+
+<section id="committee" class="py-24 bg-[#f4f6f8]">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold mb-3 text-slate-800">
+        আমাদের <span class="text-red-500">স্বেচ্ছাসেবী</span>
+      </h2>
+
+      <p class="text-slate-500 text-sm">
+        মানবতার সেবায় সর্বদা প্রস্তুত আমাদের টিম
+      </p>
+    </div>
+
+    <!-- Grid -->
+    <div class="grid grid-cols-3 gap-3 md:gap-8">
+
+      <!-- Card 1 -->
+      <div class="bg-white rounded-2xl p-3 md:p-6 text-center shadow-sm hover:shadow-lg transition relative">
+        <span class="absolute top-2 right-2 bg-red-500 text-white text-[8px] md:text-xs px-2 py-0.5 rounded-full font-bold">A+</span>
+        <img src="https://i.postimg.cc/KzWy5BYT/0F85B379-33E7-44F5-997F-ED85FECF36EA.jpg" class="w-12 h-12 md:w-24 md:h-24 mx-auto rounded-full object-cover border-4 border-red-100 mb-2">
+        <h4 class="text-[10px] md:text-lg font-bold text-slate-800">আবু সুফিয়ান</h4>
+        <p class="text-[9px] md:text-sm text-red-500 mb-2">স্বেচ্ছাসেবী</p>
+
+        <div class="flex items-center justify-center gap-1 md:gap-2 bg-slate-100 px-2 py-1 md:px-3 md:py-2 rounded-full text-[8px] md:text-sm">
+          <span class="flex items-center justify-center w-6 h-6 md:w-8 md:h-8 bg-red-500/10 text-red-500 rounded-full hover:bg-red-500 hover:text-white transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 md:w-4 md:h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.272 1.023l-1.17 1.17a16.001 16.001 0 006.586 6.586l1.17-1.17a1 1 0 011.023-.272l4.493 1.498A1 1 0 0121 17.72V20a2 2 0 01-2 2h-1C9.163 22 2 14.837 2 6V5z"/>
+            </svg>
+          </span>
+          01647424361
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl p-3 md:p-6 text-center shadow-sm hover:shadow-lg transition relative">
+        <span class="absolute top-2 right-2 bg-red-500 text-white text-[8px] md:text-xs px-2 py-0.5 rounded-full font-bold">AB+</span>
+        <img src="https://i.postimg.cc/6qGxbq7H/89A5256F-8C13-4C3B-844D-5E30BAAFD33D.png" class="w-12 h-12 md:w-24 md:h-24 mx-auto rounded-full object-cover border-4 border-red-100 mb-2">
+        <h4 class="text-[10px] md:text-lg font-bold text-slate-800">আব্দুর রহমান</h4>
+        <p class="text-[9px] md:text-sm text-red-500 mb-2">স্বেচ্ছাসেবী</p>
+
+        <div class="flex items-center justify-center gap-1 md:gap-2 bg-slate-100 px-2 py-1 md:px-3 md:py-2 rounded-full text-[8px] md:text-sm">
+          <span class="flex items-center justify-center w-6 h-6 md:w-8 md:h-8 bg-red-500/10 text-red-500 rounded-full hover:bg-red-500 hover:text-white transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 md:w-4 md:h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.272 1.023l-1.17 1.17a16.001 16.001 0 006.586 6.586l1.17-1.17a1 1 0 011.023-.272l4.493 1.498A1 1 0 0121 17.72V20a2 2 0 01-2 2h-1C9.163 22 2 14.837 2 6V5z"/>
+            </svg>
+          </span>
+          01331028965
+        </div>
+      </div>
+
+      <!-- Card 3 (same pattern) -->
+      <div class="bg-white rounded-2xl p-3 md:p-6 text-center shadow-sm hover:shadow-lg transition relative">
+        <span class="absolute top-2 right-2 bg-red-500 text-white text-[8px] md:text-xs px-2 py-0.5 rounded-full font-bold">B+</span>
+        <img src="https://i.postimg.cc/0N8C9nnK/att-h7s-Syrb-QMZ25vmb-Whhq5EAbdwcq-N26Hkn3L4p-UZnb-Ug.jpg" class="w-12 h-12 md:w-24 md:h-24 mx-auto rounded-full object-cover border-4 border-red-100 mb-2">
+        <h4 class="text-[10px] md:text-lg font-bold text-slate-800">শহিদুল ইসলাম </h4>
+        <p class="text-[9px] md:text-sm text-red-500 mb-2">স্বেচ্ছাসেবী</p>
+
+        <div class="flex items-center justify-center gap-1 md:gap-2 bg-slate-100 px-2 py-1 md:px-3 md:py-2 rounded-full text-[8px] md:text-sm">
+          <span class="flex items-center justify-center w-6 h-6 md:w-8 md:h-8 bg-red-500/10 text-red-500 rounded-full hover:bg-red-500 hover:text-white transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 md:w-4 md:h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.272 1.023l-1.17 1.17a16.001 16.001 0 006.586 6.586l1.17-1.17a1 1 0 011.023-.272l4.493 1.498A1 1 0 0121 17.72V20a2 2 0 01-2 2h-1C9.163 22 2 14.837 2 6V5z"/>
+            </svg>
+          </span>
+          01624698738
+        </div>
+      </div>
+      
+      
+      <!-- Card 1 -->
+      <div class="bg-white rounded-2xl p-3 md:p-6 text-center shadow-sm hover:shadow-lg transition relative">
+        <span class="absolute top-2 right-2 bg-red-500 text-white text-[8px] md:text-xs px-2 py-0.5 rounded-full font-bold">N/A</span>
+        <img src="https://i.postimg.cc/VkbmwWhg/file-00000000925c7243ba8ab614973ebe9f.png" class="w-12 h-12 md:w-24 md:h-24 mx-auto rounded-full object-cover border-4 border-red-100 mb-2">
+        <h4 class="text-[10px] md:text-lg font-bold text-slate-800">জাহিদ খান </h4>
+        <p class="text-[9px] md:text-sm text-red-500 mb-2">স্বেচ্ছাসেবী</p>
+
+        <div class="flex items-center justify-center gap-1 md:gap-2 bg-slate-100 px-2 py-1 md:px-3 md:py-2 rounded-full text-[8px] md:text-sm">
+          <span class="flex items-center justify-center w-6 h-6 md:w-8 md:h-8 bg-red-500/10 text-red-500 rounded-full hover:bg-red-500 hover:text-white transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 md:w-4 md:h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.272 1.023l-1.17 1.17a16.001 16.001 0 006.586 6.586l1.17-1.17a1 1 0 011.023-.272l4.493 1.498A1 1 0 0121 17.72V20a2 2 0 01-2 2h-1C9.163 22 2 14.837 2 6V5z"/>
+            </svg>
+          </span>
+          01609199007
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl p-3 md:p-6 text-center shadow-sm hover:shadow-lg transition relative">
+        <span class="absolute top-2 right-2 bg-red-500 text-white text-[8px] md:text-xs px-2 py-0.5 rounded-full font-bold">N/A</span>
+        <img src="https://i.postimg.cc/Kcr5qX8S/IMG-20260430-023328.jpg" class="w-12 h-12 md:w-24 md:h-24 mx-auto rounded-full object-cover border-4 border-red-100 mb-2">
+        <h4 class="text-[10px] md:text-lg font-bold text-slate-800">ইয়াছিন আরাফাত </h4>
+        <p class="text-[9px] md:text-sm text-red-500 mb-2">স্বেচ্ছাসেবী</p>
+
+        <div class="flex items-center justify-center gap-1 md:gap-2 bg-slate-100 px-2 py-1 md:px-3 md:py-2 rounded-full text-[8px] md:text-sm">
+          <span class="flex items-center justify-center w-6 h-6 md:w-8 md:h-8 bg-red-500/10 text-red-500 rounded-full hover:bg-red-500 hover:text-white transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 md:w-4 md:h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.272 1.023l-1.17 1.17a16.001 16.001 0 006.586 6.586l1.17-1.17a1 1 0 011.023-.272l4.493 1.498A1 1 0 0121 17.72V20a2 2 0 01-2 2h-1C9.163 22 2 14.837 2 6V5z"/>
+            </svg>
+          </span>
+          Waiting
+        </div>
+      </div>
+
+      <!-- Card 3 (same pattern) -->
+      <div class="bg-white rounded-2xl p-3 md:p-6 text-center shadow-sm hover:shadow-lg transition relative">
+        <span class="absolute top-2 right-2 bg-red-500 text-white text-[8px] md:text-xs px-2 py-0.5 rounded-full font-bold">B+</span>
+        <img src="https://i.postimg.cc/0N8C9nnK/att-h7s-Syrb-QMZ25vmb-Whhq5EAbdwcq-N26Hkn3L4p-UZnb-Ug.jpg" class="w-12 h-12 md:w-24 md:h-24 mx-auto rounded-full object-cover border-4 border-red-100 mb-2">
+        <h4 class="text-[10px] md:text-lg font-bold text-slate-800">শহিদুল ইসলাম (সাইফুল)</h4>
+        <p class="text-[9px] md:text-sm text-red-500 mb-2">স্বেচ্ছাসেবী</p>
+
+        <div class="flex items-center justify-center gap-1 md:gap-2 bg-slate-100 px-2 py-1 md:px-3 md:py-2 rounded-full text-[8px] md:text-sm">
+          <span class="flex items-center justify-center w-6 h-6 md:w-8 md:h-8 bg-red-500/10 text-red-500 rounded-full hover:bg-red-500 hover:text-white transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 md:w-4 md:h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.272 1.023l-1.17 1.17a16.001 16.001 0 006.586 6.586l1.17-1.17a1 1 0 011.023-.272l4.493 1.498A1 1 0 0121 17.72V20a2 2 0 01-2 2h-1C9.163 22 2 14.837 2 6V5z"/>
+            </svg>
+          </span>
+          01624698738
+        </div>
+      </div>
+      
+      <!-- Card 1 -->
+      <div class="bg-white rounded-2xl p-3 md:p-6 text-center shadow-sm hover:shadow-lg transition relative">
+        <span class="absolute top-2 right-2 bg-red-500 text-white text-[8px] md:text-xs px-2 py-0.5 rounded-full font-bold">A+</span>
+        <img src="https://i.postimg.cc/KzWy5BYT/0F85B379-33E7-44F5-997F-ED85FECF36EA.jpg" class="w-12 h-12 md:w-24 md:h-24 mx-auto rounded-full object-cover border-4 border-red-100 mb-2">
+        <h4 class="text-[10px] md:text-lg font-bold text-slate-800">আবু সুফিয়ান</h4>
+        <p class="text-[9px] md:text-sm text-red-500 mb-2">স্বেচ্ছাসেবী</p>
+
+        <div class="flex items-center justify-center gap-1 md:gap-2 bg-slate-100 px-2 py-1 md:px-3 md:py-2 rounded-full text-[8px] md:text-sm">
+          <span class="flex items-center justify-center w-6 h-6 md:w-8 md:h-8 bg-red-500/10 text-red-500 rounded-full hover:bg-red-500 hover:text-white transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 md:w-4 md:h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.272 1.023l-1.17 1.17a16.001 16.001 0 006.586 6.586l1.17-1.17a1 1 0 011.023-.272l4.493 1.498A1 1 0 0121 17.72V20a2 2 0 01-2 2h-1C9.163 22 2 14.837 2 6V5z"/>
+            </svg>
+          </span>
+          01647424361
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl p-3 md:p-6 text-center shadow-sm hover:shadow-lg transition relative">
+        <span class="absolute top-2 right-2 bg-red-500 text-white text-[8px] md:text-xs px-2 py-0.5 rounded-full font-bold">AB+</span>
+        <img src="https://i.postimg.cc/6qGxbq7H/89A5256F-8C13-4C3B-844D-5E30BAAFD33D.png" class="w-12 h-12 md:w-24 md:h-24 mx-auto rounded-full object-cover border-4 border-red-100 mb-2">
+        <h4 class="text-[10px] md:text-lg font-bold text-slate-800">আব্দুর রহমান</h4>
+        <p class="text-[9px] md:text-sm text-red-500 mb-2">স্বেচ্ছাসেবী</p>
+
+        <div class="flex items-center justify-center gap-1 md:gap-2 bg-slate-100 px-2 py-1 md:px-3 md:py-2 rounded-full text-[8px] md:text-sm">
+          <span class="flex items-center justify-center w-6 h-6 md:w-8 md:h-8 bg-red-500/10 text-red-500 rounded-full hover:bg-red-500 hover:text-white transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 md:w-4 md:h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.272 1.023l-1.17 1.17a16.001 16.001 0 006.586 6.586l1.17-1.17a1 1 0 011.023-.272l4.493 1.498A1 1 0 0121 17.72V20a2 2 0 01-2 2h-1C9.163 22 2 14.837 2 6V5z"/>
+            </svg>
+          </span>
+          01331028965
+        </div>
+      </div>
+
+      <!-- Card 3 (same pattern) -->
+      <div class="bg-white rounded-2xl p-3 md:p-6 text-center shadow-sm hover:shadow-lg transition relative">
+        <span class="absolute top-2 right-2 bg-red-500 text-white text-[8px] md:text-xs px-2 py-0.5 rounded-full font-bold">A+</span>
+        <img src="https://i.pravatar.cc/100?u=3" class="w-12 h-12 md:w-24 md:h-24 mx-auto rounded-full object-cover border-4 border-red-100 mb-2">
+        <h4 class="text-[10px] md:text-lg font-bold text-slate-800">তানভীর আহমেদ</h4>
+        <p class="text-[9px] md:text-sm text-red-500 mb-2">স্বেচ্ছাসেবী</p>
+
+        <div class="flex items-center justify-center gap-1 md:gap-2 bg-slate-100 px-2 py-1 md:px-3 md:py-2 rounded-full text-[8px] md:text-sm">
+          <span class="flex items-center justify-center w-6 h-6 md:w-8 md:h-8 bg-red-500/10 text-red-500 rounded-full hover:bg-red-500 hover:text-white transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 md:w-4 md:h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.272 1.023l-1.17 1.17a16.001 16.001 0 006.586 6.586l1.17-1.17a1 1 0 011.023-.272l4.493 1.498A1 1 0 0121 17.72V20a2 2 0 01-2 2h-1C9.163 22 2 14.837 2 6V5z"/>
+            </svg>
+          </span>
+          01934-567890
+        </div>
+      </div>
+
+      <!-- বাকি cards একইভাবে থাকবে (4–9) -->
+      <!-- শুধু phone icon অংশ replace করলেই হবে -->
+
+    </div>
+  </div>
+</section>
+
+
+    <section id="contact" class="py-32 bg-[#f8fafc]">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="bg-white rounded-[3.5rem] shadow-2xl shadow-slate-200/50 overflow-hidden border border-slate-100">
+            <div class="grid lg:grid-cols-5 items-stretch">
+                
+                <div class="lg:col-span-2 bg-slate-900 p-12 md:p-16 text-white flex flex-col justify-between">
+                    <div class="space-y-10">
+                        <div>
+                            <h3 class="text-4xl font-bold mb-4 italic">যোগাযোগ</h3>
+                            <p class="text-slate-400 font-light">যেকোনো প্রশ্ন বা সাহায্যের জন্য আমাদের মেসেজ করুন। আমরা ২৪ ঘণ্টার মধ্যে উত্তর দেব।</p>
+                        </div>
+                        
+                        <div class="space-y-8">
+                            <div class="flex items-center gap-6 group">
+                                <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-green-600 transition-all">
+                                    <i data-lucide="phone" class="w-5 h-5"></i>
+                                </div>
+                                <a href="tel:+8801615308064" class="text-sm font-medium">+8801615308064</a>
+                            </div>
+
+                            <div class="flex items-center gap-6 group">
+                                <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-green-600 transition-all">
+                                    <i data-lucide="mail" class="w-5 h-5"></i>
+                                </div>
+                                <a href="mailto:info@gramsheba.org" class="text-sm font-medium">info@gramsheba.org</a>
+                            </div>
+
+                            <div class="flex items-center gap-6 group">
+                                <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-green-600 transition-all">
+                                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                                </div>
+                                <p class="text-sm font-medium italic text-slate-300">কুরকামতা, শাহরাস্তি, চাঁদপুর-৩৬২০</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-12 pt-10 border-t border-white/10">
+                        <h4 class="text-xs uppercase tracking-widest text-slate-500 font-bold mb-6">আমাদের সোশ্যাল মিডিয়া</h4>
+                        <div class="flex gap-5">
+                            <a href="#" class="hover:text-green-500 transition-all"><i data-lucide="facebook"></i></a>
+                            <a href="#" class="hover:text-green-500 transition-all"><i data-lucide="twitter"></i></a>
+                            <a href="#" class="hover:text-green-500 transition-all"><i data-lucide="youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-3 p-12 md:p-20 bg-white">
+                    
+                    <!-- ✅ Formspree Form -->
+                    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="space-y-8">
+
+                        <div class="grid md:grid-cols-2 gap-8">
+                            <div class="space-y-3">
+                                <label class="text-sm font-bold text-slate-500 ml-1">আপনার পূর্ণ নাম</label>
+                                <input type="text" name="name" placeholder="উদা: আরিফ হাসান" class="w-full p-5 rounded-2xl bg-slate-50 input-focus text-slate-800" required>
+                            </div>
+
+                            <div class="space-y-3">
+                                <label class="text-sm font-bold text-slate-500 ml-1">ফোন নম্বর</label>
+                                <input type="text" name="phone" placeholder="০১৭১১-xxxxxx" class="w-full p-5 rounded-2xl bg-slate-50 input-focus text-slate-800" required>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-3">
+                            <label class="text-sm font-bold text-slate-500 ml-1">বার্তার বিষয়</label>
+                            <select name="subject" class="w-full p-5 rounded-2xl bg-slate-50 input-focus text-slate-800 appearance-none">
+                                <option>সাধারণ জিজ্ঞাসা</option>
+                                <option>অনুদান সংক্রান্ত</option>
+                                <option>সদস্য হওয়ার আবেদন</option>
+                                <option>অন্যান্য</option>
+                            </select>
+                        </div>
+
+                        <div class="space-y-3">
+                            <label class="text-sm font-bold text-slate-500 ml-1">আপনার বার্তা</label>
+                            <textarea name="message" rows="5" placeholder="এখানে বিস্তারিত লিখুন..." class="w-full p-5 rounded-2xl bg-slate-50 input-focus text-slate-800" required></textarea>
+                        </div>
+
+                        <!-- hidden fields -->
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_subject" value="New Contact Message">
+
+                        <button type="submit" class="w-full bg-green-600 hover:bg-slate-900 text-white font-bold py-6 rounded-2xl transition-all shadow-xl shadow-green-100 flex items-center justify-center gap-3 group">
+                            বার্তা পাঠান 
+                            <i data-lucide="send" class="w-5 h-5 group-hover:translate-x-2 group-hover:-translate-y-1 transition-transform"></i>
+                        </button>
+
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Lucide Icons -->
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>
+  lucide.createIcons();
+</script>
+
+<!-- Input Focus Style -->
+<style>
+.input-focus:focus {
+    outline: none;
+    border: 2px solid #16a34a;
+    background-color: white;
+}
+</style>
+    
+    <section class="py-16 border-t border-slate-100 bg-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h4 class="text-xs uppercase tracking-widest text-slate-400 font-bold mb-10 italic">গণমাধ্যমে আমরা</h4>
+            <div class="flex flex-wrap justify-center gap-12 items-center">
+                <a href="https://shahrastisomoy.com/"><img src="https://i.ibb.co/chcYdj79/images.png" class="h-8 news-logo" alt="Media"></a>
+                <a href="https://shahrastinews.com/"><img src="https://media.prothomalo.com/prothomalo/import/default/2016/03/15/4d3620a7127d4a031a05a962fcc4b253-palo-logo.jpg" class="h-8 news-logo" alt="Media"></a>
+                <a href="https://www.kalerkantho.com/"><img src="https://logovectordl.com/wp-content/uploads/2019/12/kaler-kantho-logo-vector.png" class="h-10 news-logo" alt="Media"></a>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="bg-white pt-20 pb-10 border-t border-slate-100">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+        <div class="mb-12">
+            <p class="text-slate-400 font-bold tracking-widest uppercase text-xs mb-6">অনুদানের নম্বর (বিকাশ/নগদ)</p>
+            <div class="flex flex-wrap justify-center gap-6">
+                <span class="inline-flex items-center gap-3 px-6 py-3 bg-pink-50 text-pink-600 rounded-full font-bold border border-pink-100 shadow-sm">
+                    <img src="https://i.ibb.co/Qj3LQYWq/c34b1744cdd3f245d55d444f74c9f9b9.png" alt="bKash" class="w-8 h-auto">
+                    bKash: 01615308064
+                </span>
+                
+                <span class="inline-flex items-center gap-3 px-6 py-3 bg-orange-50 text-orange-600 rounded-full font-bold border border-orange-100 shadow-sm">
+                    <img src="https://www.logo.wine/a/logo/Nagad/Nagad-Logo.wine.svg" alt="Nagad" class="w-10 h-auto">
+                    Nagad: 01615308064
+                </span>
+            </div>
+        </div>
+        
+        <div class="w-full h-px bg-slate-100 mb-10"></div>
+        
+        <div class="flex flex-col md:flex-row justify-between items-center gap-6 text-slate-400 text-sm">
+            <p>© ২০২৬ গ্রামসেবা কল্যাণ সংস্থা। সর্বস্বত্ব সংরক্ষিত।</p>
+            <div class="flex gap-8">
+                <a href="#" class="hover:text-green-600 transition-colors">প্রাইভেসি পলিসি</a>
+                <a href="#" class="hover:text-green-600 transition-colors">শর্তাবলী</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script>
+        // আইকন লোড করা
+        lucide.createIcons();
+
+        // স্ক্রল ইফেক্ট
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-xl', 'h-16');
+                nav.classList.remove('h-20');
+            } else {
+                nav.classList.remove('shadow-xl', 'h-16');
+                nav.classList.add('h-20');
+            }
+        });
+    </script>
+</body>
+</html>
+
+
